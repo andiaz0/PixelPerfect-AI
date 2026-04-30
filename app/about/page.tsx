@@ -1,7 +1,13 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Sparkles, Users, Target } from "lucide-react"
+
+const services = [
+  "Lyerje të brendshme dhe të jashtme",
+  "Punime me gips dhe knauf",
+  "Rregullim dhe dekorim muresh",
+  "Renovime të plota",
+]
 
 export default function AboutPage() {
   return (
@@ -14,83 +20,63 @@ export default function AboutPage() {
           className="max-w-4xl mx-auto"
         >
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight mb-6 text-center">
-            About InvoiceFlow Pro
+            Në çdo hapësirë, muret tregojnë cilësinë e punës.
           </h1>
-          <p className="text-xl text-gray-600 text-center mb-16 max-w-2xl mx-auto">
-            We're on a mission to help trade businesses turn measurements into
-            accurate invoices without the admin headache.
+          <p className="text-xl text-gray-600 text-center mb-16 max-w-3xl mx-auto">
+            Në Uni Dizajn, ne nuk bëjmë vetëm lyerje — ne krijojmë sipërfaqe të
+            pastra, të drejta dhe të qëndrueshme.
           </p>
 
-          <div className="prose prose-lg max-w-none mb-16">
+          <div className="prose prose-lg max-w-none mb-12">
             <p className="text-gray-700 leading-relaxed mb-6">
-              InvoiceFlow Pro was created alongside renovation crews who were
-              tired of juggling measurements, spreadsheets, and invoice PDFs.
-              We built a focused platform that links measurements directly to
-              priced line items, so invoicing is fast, accurate, and easy to
-              explain to clients.
+              Shumë objekte përballen me mure të pabarabarta, punë jo të pastër,
+              dhe bojë që bie pas pak kohe. Këto ndodhin kur procesi nuk ndiqet
+              si duhet. Tek ne, çdo projekt realizohet hap pas hapi, me standard
+              profesional.
             </p>
             <p className="text-gray-700 leading-relaxed mb-6">
-              From painters and drywallers to plumbers and insulation teams, we
-              help companies standardize pricing, track payments, and keep every
-              project organized in a single workspace.
+              Fillojmë nga baza: muret me bllok ose tullë janë të ashpra dhe jo
+              të gatshme për lyerje. Aplikojmë malter për të rrafshuar
+              sipërfaqen dhe për të krijuar një bazë të fortë. Pas tharjes,
+              vazhdojmë me glet, ku bëhet rregullimi i imtë dhe lëmimi i murit.
+              Ky është hapi ku dallon cilësia.
             </p>
-            <p className="text-gray-700 leading-relaxed">
-              Our commitment is simple: remove admin friction so crews can focus
-              on craftsmanship while the business stays profitable and compliant.
+            <p className="text-gray-700 leading-relaxed mb-6">
+              Më pas aplikojmë primer, që siguron lidhje të fortë të bojës dhe
+              shmang njollat. Në fund, realizojmë lyerjen me dy shtresa, duke
+              përdorur materiale cilësore dhe teknikë profesionale. Çdo detaj
+              kontrollohet — nga qoshet deri tek vijat e tavanit.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-20">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="text-center"
-            >
-              <div className="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4">
-                <Target className="h-8 w-8 text-gray-900" />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">Our Mission</h3>
-              <p className="text-gray-600">
-                Help every trade business invoice faster and get paid with
-                confidence.
-              </p>
-            </motion.div>
+          <div className="bg-gray-50 rounded-2xl p-8 mb-12">
+            <h2 className="text-2xl font-semibold mb-4">Çfarë ofrojmë</h2>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-gray-700">
+              {services.map((service) => (
+                <li key={service} className="flex items-start gap-2">
+                  <span className="mt-1 inline-block h-2 w-2 rounded-full bg-gray-900" />
+                  <span>{service}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-center"
-            >
-              <div className="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4">
-                <Sparkles className="h-8 w-8 text-gray-900" />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">Innovation</h3>
-              <p className="text-gray-600">
-                We automate measurements, line items, and analytics so teams can
-                scale without extra admin.
-              </p>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="text-center"
-            >
-              <div className="w-16 h-16 rounded-full bg-gray-100 flex items-center justify-center mx-auto mb-4">
-                <Users className="h-8 w-8 text-gray-900" />
-              </div>
-              <h3 className="text-xl font-semibold mb-2">Community</h3>
-              <p className="text-gray-600">
-                We listen to contractors and crew leads to ship tools that solve
-                real on-site workflows.
-              </p>
-            </motion.div>
+          <div className="prose prose-lg max-w-none">
+            <p className="text-gray-700 leading-relaxed mb-6">
+              Ne dallojmë sepse punojmë pastër, respektojmë afatet dhe i
+              kushtojmë rëndësi çdo detaji. Nga përvoja jonë, problemet më të
+              mëdha vijnë kur anashkalohet primeri ose nuk bëhet lëmimi si
+              duhet.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+              Një mur i përgatitur mirë bën që edhe bojërat më të thjeshta të
+              duken perfekte. Në hapësira me lagështi, përdorim bojë kundër
+              mykut për mbrojtje afatgjatë.
+            </p>
+            <p className="text-gray-900 font-medium text-xl leading-relaxed">
+              Nëse doni një punë që duket profesionale dhe zgjat me vite — na
+              kontaktoni sot. Uni Dizajn — transformojmë hapësirën tuaj.
+            </p>
           </div>
         </motion.div>
       </div>
